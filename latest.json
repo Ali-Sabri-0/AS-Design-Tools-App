@@ -1,16 +1,16 @@
 {
-    "version":  "7.8.90",
+    "version":  "7.8.91",
     "released":  "2026-12-30",
-    "notes":  "Walls Design: ductile pier shear in seismic combinations only, pier Ductile default, bar-size boxes follow Preferences. Slabs: removed model drops are reported in Shear Stresses Check.",
+    "notes":  "Copy RFT button in Walls Design, Check for updates in About, Revit Setup with ready-made add-in.",
     "app":  {
-                "file":  "AS-Design-Tools-7.8.90.exe",
-                "url":  "https://github.com/Ali-Sabri-0/as-design-tools-app/releases/download/v7.8.90/AS-Design-Tools-7.8.90.exe",
-                "sha256":  "d1d406788507ecd39b4fbf6d6aee7cc2b594530edaf5a9f4e8afb6f1d4f937e4",
-                "size":  11165184
+                "file":  "AS-Design-Tools-7.8.91.exe",
+                "url":  "https://github.com/Ali-Sabri-0/as-design-tools-app/releases/download/v7.8.91/AS-Design-Tools-7.8.91.exe",
+                "sha256":  "f1be01468675b051c80f6a19951b674cb7b5edd0356b1198e97aa585c66044c9",
+                "size":  11173376
             },
     "revit":  {
-                  "file":  "AS-Design-Tools-for-Revit-Setup-7.8.90.exe",
-                  "url":  "https://github.com/Ali-Sabri-0/as-design-tools-app/releases/download/v7.8.90/AS-Design-Tools-for-Revit-Setup-7.8.90.exe",
+                  "file":  "AS-Design-Tools-for-Revit-Setup-7.8.91.exe",
+                  "url":  "https://github.com/Ali-Sabri-0/as-design-tools-app/releases/download/v7.8.91/AS-Design-Tools-for-Revit-Setup-7.8.91.exe",
                   "sha256":  "bb15c6af7c08e6c41ea8ac39d34e242fef1a32e0d96841480d6ffa1025e006a4",
                   "size":  13990400,
                   "years":  "2022-2027"
