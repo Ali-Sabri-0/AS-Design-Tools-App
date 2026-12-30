@@ -1,18 +1,19 @@
 {
-    "version":  "7.8.91",
+    "version":  "7.8.92",
     "released":  "2026-12-30",
-    "notes":  "Copy RFT button in Walls Design, Check for updates in About, Revit Setup with ready-made add-in.",
+    "notes":  "Revit add-in: Check for updates in its About window (downloads and checks the Revit installer). The public page is now AS-Design-Tools-App with a new README, icon and screenshots.",
     "app":  {
-                "file":  "AS-Design-Tools-7.8.91.exe",
-                "url":  "https://github.com/Ali-Sabri-0/as-design-tools-app/releases/download/v7.8.91/AS-Design-Tools-7.8.91.exe",
-                "sha256":  "f1be01468675b051c80f6a19951b674cb7b5edd0356b1198e97aa585c66044c9",
-                "size":  11173376
+                "file":  "AS-Design-Tools-7.8.92.exe",
+                "url":  "https://github.com/Ali-Sabri-0/AS-Design-Tools-App/releases/download/v7.8.92/AS-Design-Tools-7.8.92.exe",
+                "sha256":  "a483149f5ff0f1d39a29eb74277c9f3adcaa4af58f8020e8f24fee605589cfde",
+                "size":  11174912
             },
     "revit":  {
-                  "file":  "AS-Design-Tools-for-Revit-Setup-7.8.91.exe",
-                  "url":  "https://github.com/Ali-Sabri-0/as-design-tools-app/releases/download/v7.8.91/AS-Design-Tools-for-Revit-Setup-7.8.91.exe",
-                  "sha256":  "bb15c6af7c08e6c41ea8ac39d34e242fef1a32e0d96841480d6ffa1025e006a4",
-                  "size":  13990400,
-                  "years":  "2022-2027"
+                  "file":  "AS-Design-Tools-for-Revit-Setup-7.8.92.exe",
+                  "url":  "https://github.com/Ali-Sabri-0/AS-Design-Tools-App/releases/download/v7.8.92/AS-Design-Tools-for-Revit-Setup-7.8.92.exe",
+                  "sha256":  "72a2c444dacab9a50d3a1fd53a41ab2a23c04a3a1981217d0e28c8eb4486e31c",
+                  "size":  14016000,
+                  "years":  "2022-2027",
+                  "version":  "7.8.92"
               }
 }
