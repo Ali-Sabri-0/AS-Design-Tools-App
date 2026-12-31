@@ -1,16 +1,16 @@
 {
-    "version":  "7.8.92",
-    "released":  "2026-12-30",
-    "notes":  "Revit add-in: Check for updates in its About window (downloads and checks the Revit installer). The public page is now AS-Design-Tools-App with a new README, icon and screenshots.",
+    "version":  "7.8.93",
+    "released":  "2026-12-31",
+    "notes":  "Normal Stresses Design: Rebars from level... takes the extra rebars of another level (whole level, one layer, one direction or a box) and says which to increase, delete, add or shorten. The Revit Setup is unchanged (7.8.92).",
     "app":  {
-                "file":  "AS-Design-Tools-7.8.92.exe",
-                "url":  "https://github.com/Ali-Sabri-0/AS-Design-Tools-App/releases/download/v7.8.92/AS-Design-Tools-7.8.92.exe",
-                "sha256":  "a483149f5ff0f1d39a29eb74277c9f3adcaa4af58f8020e8f24fee605589cfde",
-                "size":  11174912
+                "file":  "AS-Design-Tools-7.8.93.exe",
+                "url":  "https://github.com/Ali-Sabri-0/AS-Design-Tools-App/releases/download/v7.8.93/AS-Design-Tools-7.8.93.exe",
+                "sha256":  "c9f2857093d77409d5dea006c38f4aea1436be8af4232209142ebdc549b2b50b",
+                "size":  11319296
             },
     "revit":  {
-                  "file":  "AS-Design-Tools-for-Revit-Setup-7.8.92.exe",
-                  "url":  "https://github.com/Ali-Sabri-0/AS-Design-Tools-App/releases/download/v7.8.92/AS-Design-Tools-for-Revit-Setup-7.8.92.exe",
+                  "file":  "AS-Design-Tools-for-Revit-Setup-7.8.93.exe",
+                  "url":  "https://github.com/Ali-Sabri-0/AS-Design-Tools-App/releases/download/v7.8.93/AS-Design-Tools-for-Revit-Setup-7.8.93.exe",
                   "sha256":  "72a2c444dacab9a50d3a1fd53a41ab2a23c04a3a1981217d0e28c8eb4486e31c",
                   "size":  14016000,
                   "years":  "2022-2027",
