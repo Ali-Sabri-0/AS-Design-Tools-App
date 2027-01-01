@@ -1,16 +1,16 @@
 {
-    "version":  "7.8.93",
-    "released":  "2026-12-31",
-    "notes":  "Normal Stresses Design: Rebars from level... takes the extra rebars of another level (whole level, one layer, one direction or a box) and says which to increase, delete, add or shorten. The Revit Setup is unchanged (7.8.92).",
+    "version":  "7.8.94",
+    "released":  "2027-01-01",
+    "notes":  "Manual tools: the Smart panel - a new input panel in all 19 manual tools: one line that takes several values at once, short tabs, aligned rows, picture choices and a \"Same for all items\" card. The Revit Setup is unchanged (7.8.92).",
     "app":  {
-                "file":  "AS-Design-Tools-7.8.93.exe",
-                "url":  "https://github.com/Ali-Sabri-0/AS-Design-Tools-App/releases/download/v7.8.93/AS-Design-Tools-7.8.93.exe",
-                "sha256":  "c9f2857093d77409d5dea006c38f4aea1436be8af4232209142ebdc549b2b50b",
-                "size":  11319296
+                "file":  "AS-Design-Tools-7.8.94.exe",
+                "url":  "https://github.com/Ali-Sabri-0/AS-Design-Tools-App/releases/download/v7.8.94/AS-Design-Tools-7.8.94.exe",
+                "sha256":  "93eb9d9d70c37f672e0675753dc674b9510ed171c6a60eccb86782fbb08e0d44",
+                "size":  11423232
             },
     "revit":  {
-                  "file":  "AS-Design-Tools-for-Revit-Setup-7.8.93.exe",
-                  "url":  "https://github.com/Ali-Sabri-0/AS-Design-Tools-App/releases/download/v7.8.93/AS-Design-Tools-for-Revit-Setup-7.8.93.exe",
+                  "file":  "AS-Design-Tools-for-Revit-Setup-7.8.94.exe",
+                  "url":  "https://github.com/Ali-Sabri-0/AS-Design-Tools-App/releases/download/v7.8.94/AS-Design-Tools-for-Revit-Setup-7.8.94.exe",
                   "sha256":  "72a2c444dacab9a50d3a1fd53a41ab2a23c04a3a1981217d0e28c8eb4486e31c",
                   "size":  14016000,
                   "years":  "2022-2027",
